@@ -21,3 +21,4 @@ Here my **.elf** file is present in the current directory, if not you may have t
 ```
 run
 ```
+![Example msp430 debug output](https://github.com/csbenk/msp430-experiments/blob/master/images/1.png)
