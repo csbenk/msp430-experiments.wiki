@@ -10,12 +10,14 @@ One of the output should have something like this _Texas Instruments, Inc. **eZ4
 ```
 sudo mspdebug rf2500
 ```
-2. Burning the executable; Run the following inside the debugger
+
+3. Burning the executable; Run the following inside the debugger
 ```
 prog main.elf
 ```
 Here my **.elf** file is present in the current directory, if not you may have to mention the relative path.
-3. Running the executable; Run the following inside the debugger
+
+4. Running the executable; Run the following inside the debugger
 ```
 run
 ```
