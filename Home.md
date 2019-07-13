@@ -1,0 +1,21 @@
+Welcome to the msp430-experiments wiki!
+### Burning your executable (.elf) from ubuntu machine on to MSP430
+1. Check if the msp430 is connected to your PC.
+```
+lsusb
+```
+One of the output should have something like this _Texas Instruments, Inc. **eZ430** Development Tool_.
+
+2. Open mspdebug (_debugger for msp430_) on your terminal 
+```
+sudo mspdebug rf2500
+```
+2. Burning the executable; Run the following inside the debugger
+```
+prog main.elf
+```
+Here my **.elf** file is present in the current directory, if not you may have to mention the relative path.
+3. Running the executable; Run the following inside the debugger
+```
+run
+```
